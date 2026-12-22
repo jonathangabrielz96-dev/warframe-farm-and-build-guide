@@ -4,9 +4,12 @@ A personal, offline guide: search any Warframe item and see every way to get it:
 node, mission type, rotation, bounty, enemy) with the official odds, which vendor, Baro Ki'Teer visit or
 Market listing sells it, which planets drop a resource, and a link to other players' offers. Each place
 says how to unlock it. Warframe pages show the parts and a mod build computed from each ability's numbers;
-companion pages show how to get each companion and the mods that fit it. The Shops tab lists each place
+companion pages show how to get each companion and the mods that fit it, and for a beast companion its
+claws with their stats and every mod they take, each with where to get it. The Shops tab lists each place
 with shops (the Relays, Cetus, Fortuna and the other towns): how to get there, where each vendor stands,
-what it sells and how to earn its currency, with a countdown to Baro Ki'Teer's next visit.
+what it sells and how to earn its currency, with a countdown to Baro Ki'Teer's next visit; every vendor card
+spells out how to earn what it charges, step by step. A Back button, links on every level of the page title, and
+pages that keep your place when you go back make it easy to find your way around.
 
 On an iPhone: open the site in Safari, tap Share, then Add to Home Screen, and open it once from that
 icon while online. It saves itself and every image, and then works without internet.
