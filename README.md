@@ -4,14 +4,16 @@ A personal, offline guide: search any Warframe item and see every way to get it:
 node, mission type, rotation, bounty, enemy) with the official odds, which vendor, Baro Ki'Teer visit or
 Market listing sells it, which planets drop a resource, and a link to other players' offers. Each place
 says how to unlock it. Warframe pages show the parts and a mod build computed from each ability's numbers;
-companion pages show how to get each companion and the mods that fit it.
+companion pages show how to get each companion and the mods that fit it. The Shops tab lists each place
+with shops (the Relays, Cetus, Fortuna and the other towns): how to get there, where each vendor stands,
+what it sells and how to earn its currency, with a countdown to Baro Ki'Teer's next visit.
 
 On an iPhone: open the site in Safari, tap Share, then Add to Home Screen, and open it once from that
 icon while online. It saves itself and every image, and then works without internet.
 
-Data: Digital Extremes' official drop tables and Public Export. Shops, Baro Ki'Teer, Market prices,
-planet resources, enemy locations, planet unlocks and explanations come from the official Warframe
-wiki (wiki.warframe.com), whose text and data are licensed CC BY-NC-SA 3.0
+Data: Digital Extremes' official drop tables and Public Export. Shops and the places they stand in,
+Baro Ki'Teer and his schedule, Market prices, planet resources, enemy locations, planet unlocks and
+explanations come from the official Warframe wiki (wiki.warframe.com), whose text and data are licensed CC BY-NC-SA 3.0
 (https://creativecommons.org/licenses/by-nc-sa/3.0/). What this guide builds from them is shared
 under the same licence.
 
