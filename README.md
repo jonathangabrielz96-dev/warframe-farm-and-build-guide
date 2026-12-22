@@ -5,7 +5,10 @@ node, mission type, rotation, bounty, enemy) with the official odds, which vendo
 Market listing sells it, which planets drop a resource, and a link to other players' offers. Each place
 says how to unlock it. Warframe pages show the parts and a mod build computed from each ability's numbers;
 companion pages show how to get each companion and the mods that fit it, and for a beast companion its
-claws with their stats and every mod they take, each with where to get it. The Shops tab lists each place
+claws with their stats and every mod they take, each with where to get it. Every mod says where it goes
+(the Warframe, its Exilus slot, a weapon class, a companion) and, for a set mod, every piece of its set with
+the set bonus. Each Focus school's Ways come in the order to get and max them, with their cost, which ones
+give your Warframe energy, and which ones you can keep in every school. The Shops tab lists each place
 with shops (the Relays, Cetus, Fortuna and the other towns): how to get there, where each vendor stands,
 what it sells and how to earn its currency, with a countdown to Baro Ki'Teer's next visit; every vendor card
 spells out how to earn what it charges, step by step. A Back button, links on every level of the page title, and
