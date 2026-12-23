@@ -1,27 +1,42 @@
 # Warframe Farm & Build Guide
 
-A personal, offline guide: search any Warframe item and see every way to get it: where it drops (planet,
-node, mission type, rotation, bounty, enemy) with the official odds, which vendor, Baro Ki'Teer visit or
-Market listing sells it, which planets drop a resource, and a link to other players' offers. Each place
-says how to unlock it. Warframe pages show the parts and a mod build computed from each ability's numbers;
-companion pages show how to get each companion and the mods that fit it, and for a beast companion its
-claws with their stats and every mod they take, each with where to get it. Every mod says where it goes
-(the Warframe, its Exilus slot, a weapon class, a companion) and, for a set mod, every piece of its set with
-the set bonus. Each Focus school's Ways come in the order to get and max them, with their cost, which ones
-give your Warframe energy, and which ones you can keep in every school. The Shops tab lists each place
-with shops (the Relays, Cetus, Fortuna and the other towns): how to get there, where each vendor stands,
-what it sells and how to earn its currency, with a countdown to Baro Ki'Teer's next visit; every vendor card
-spells out how to earn what it charges, step by step. A Back button, links on every level of the page title, and
-pages that keep your place when you go back make it easy to find your way around.
+A personal, offline guide to Warframe: search any item and see how to get it, the easy way first.
+
+**Where to get it**
+- Every drop with its planet, node, mission type, rotation, bounty or enemy, the official odds, and how many
+  tries that is on average. Places are compared by what a round gives, and the page says how long to stay.
+  When a shop, a clan's Dojo or a quest is easier than the drop, it comes first.
+- The way players get a thing where the drop tables only name a minor source: Endo, Credits, Kuva, ores, fish.
+- Everything each vendor sells, looks included, what it costs, and how to earn that, step by step: the Relays,
+  Cetus, Fortuna, the Necralisk, the Zariman, Höllvania, the Tau system, Nightwave, and Baro Ki'Teer with a
+  countdown to his next visit. Where goods take turns, what is on sale now and when each comes back.
+- How to start each quest and what it gives, what each Junction gives, and steps for more than 700 items.
+- A page for every planet, node, enemy, activity and bounty with what it needs and everything it gives.
+- The Circuit's weeks: when each Warframe and each Incarnon upgrade is open, with dates.
+
+**What to build**
+- For every Warframe the mods that raise its abilities most, for all four or for the one you pick, and the
+  weapons that go with that build, each with its own mods.
+- For every weapon its best mods, elements, Forma and Incarnon upgrades; for Kuva, Tenet and Coda weapons
+  also the best bonus element and the Warframes that give it.
+- The best parts and breeds of every pet, the claws of the beasts with every mod they take, and the order in
+  which to get each Focus school's Ways.
+
+**Step by step**
+- Farming a Kuva, Tenet or Coda weapon, Requiem mods, which Liches to keep as crew, building a MOA or a
+  Hound, breeding Kubrows and Kavats, and using a clan's Dojo.
 
 On an iPhone: open the site in Safari, tap Share, then Add to Home Screen, and open it once from that
 icon while online. It saves itself and every image, and then works without internet.
 
-Data: Digital Extremes' official drop tables and Public Export. Shops and the places they stand in,
-Baro Ki'Teer and his schedule, Market prices, planet resources, enemy locations, planet unlocks and
-explanations come from the official Warframe wiki (wiki.warframe.com), whose text and data are licensed CC BY-NC-SA 3.0
-(https://creativecommons.org/licenses/by-nc-sa/3.0/). What this guide builds from them is shared
-under the same licence.
+## Where the numbers come from
+Digital Extremes' official drop tables, Public Export, patch notes and yearly usage numbers come first.
+Shops, places, quests, planet resources, enemy locations and explanations come from the official Warframe
+wiki (wiki.warframe.com), whose text and data are licensed CC BY-NC-SA 3.0
+(https://creativecommons.org/licenses/by-nc-sa/3.0/). Where a wiki page is behind the game, the newer
+official source wins. The builds, the weapon rankings, the order of the ways to an item and the dates of what
+changes by the week are worked out by this guide from those numbers; each page says how. What this guide builds from the wiki is
+shared under the same licence.
 
 Warframe and its images are (c) Digital Extremes Ltd. This is a non-commercial fan tool, not made or
 endorsed by Digital Extremes. Fonts: Noto Sans and Saira Extra Condensed, SIL Open Font License 1.1
