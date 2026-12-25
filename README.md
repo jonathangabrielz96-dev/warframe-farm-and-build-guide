@@ -15,12 +15,14 @@ A personal, offline guide to Warframe: search any item and see how to get it, th
 - The Circuit's weeks: when each Warframe and each Incarnon upgrade is open, with dates.
 
 **What to build**
-- For every Warframe the mods that raise its abilities most, for all four or for the one you pick, and the
-  weapons that go with that build, each with its own mods.
+- For every Warframe the build that gets most done in missions, calculated from its whole kit: mods, its own
+  augments, aura, arcanes and Archon Shards, for all four abilities or for the one you pick, before and after
+  Forma. Each piece says what it is worth and what can take its place; the page says how to play the build,
+  which abilities to take from Helminth, and which weapons go with it, each with its own mods.
 - For every weapon its best mods, elements, Forma and Incarnon upgrades; for Kuva, Tenet and Coda weapons
   also the best bonus element and the Warframes that give it.
-- The best parts and breeds of every pet, the claws of the beasts with every mod they take, and the order in
-  which to get each Focus school's Ways.
+- For every pet its best ten mods, the best mods for its claws or its weapon, and which pets help most; the
+  best parts and breeds; and the order in which to get each Focus school's Ways.
 
 **Step by step**
 - Farming a Kuva, Tenet or Coda weapon, Requiem mods, which Liches to keep as crew, building a MOA or a
